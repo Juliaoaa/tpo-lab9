@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+лр9.docx
+лр9.pdf
+results.txt
